@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>interactive login & signup website</title>
+  <link rel="stylesheet" href="minazuki.css">
+</head>
+<body>
+  <div class="card">
+    <h2>✨ welcome</h2>
+    <div class="toggle-tabs">
+      <button class="toggle-tab active" id="loginTab" aria-pressed="true">log in</button>
+      <button class="toggle-tab" id="signupTab" aria-pressed="false">sign up</button>
+    </div>
+
+    <!-- message area (validation & feedback) -->
+    <div id="messageArea"></div>
+
+    
+    <div id="loginForm" class="form-container">
+      <div class="input-group">
+        <label>📧 email</label>
+        <input type="email" id="loginEmail" class="input-field" placeholder="your@email.com" autocomplete="email">
+      </div>
+      <div class="input-group">
+        <label>🔒 password</label>
+        <input type="password" id="loginPassword" class="input-field" placeholder="••••••••" autocomplete="current-password">
+      </div>
+      <button class="btn" id="loginBtn">log in</button>
+      <div class="action-link">
+        don't have an account? <span id="switchToSignup">sign up</span>
+      </div>
+    </div>
+
+    <!-- SIGNUP FORM (hidden initially) -->
+    <div id="signupForm" class="form-container" style="display: none;">
+      <div class="input-group">
+        <label>👤 full name</label>
+        <input type="text" id="signupName" class="input-field" placeholder="Alex Rivera" autocomplete="name">
+      </div>
+      <div class="input-group">
+        <label>📧 email</label>
+        <input type="email" id="signupEmail" class="input-field" placeholder="hello@domain.com" autocomplete="email">
+      </div>
+      <div class="input-group">
+        <label>🔑 password</label>
+        <input type="password" id="signupPassword" class="input-field" placeholder="min 6 characters" autocomplete="new-password">
+      </div>
+      <div class="input-group">
+        <label>✓ confirm password</label>
+        <input type="password" id="signupConfirm" class="input-field" placeholder="re-enter password" autocomplete="off">
+      </div>
+      <button class="btn" id="signupBtn">create account</button>
+      <div class="action-link">
+        already a member? <span id="switchToLogin">log in</span>
+      </div>
+    </div>
+
+    
+   
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
